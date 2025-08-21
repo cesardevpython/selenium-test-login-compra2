@@ -1,0 +1,2 @@
+# Realizando testes de automação com o Selenium
+Projeto simples de automação para fins de prática com Selenium, onde a automação vai logar no site, adicionar e remover itens e depois prosseguir com a compra até o fim.
